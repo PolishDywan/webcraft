@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+/* Material 3 Global Base Styles */
+@layer base {
+  * {
+    @apply border-outline;
+  }
+
+  body {
+    @apply bg-surface text-on-surface antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  /* Smooth scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Material 3 Typography Classes */
+@layer components {
+  /* Display */
+  .display-large {
+    @apply text-6xl font-normal tracking-tight leading-tight;
+    /* 57px / 64px */
+    font-size: 3.5625rem;
+    line-height: 4rem;
+  }
+
+  .display-medium {
+    @apply text-5xl font-normal tracking-tight leading-tight;
+    /* 45px / 52px */
+    font-size: 2.8125rem;
+    line-height: 3.25rem;
+  }
+
+  .display-small {
+    @apply text-4xl font-normal tracking-tight leading-tight;
+    /* 36px / 44px */
+    font-size: 2.25rem;
+    line-height: 2.75rem;
+  }
+
+  /* Headline */
+  .headline-large {
+    @apply text-3xl font-normal tracking-tight leading-snug;
+    /* 32px / 40px */
+    font-size: 2rem;
+    line-height: 2.5rem;
+  }
+
+  .headline-medium {
+    @apply text-2xl font-normal tracking-tight leading-snug;
+    /* 28px / 36px */
+    font-size: 1.75rem;
+    line-height: 2.25rem;
+  }
+
+  .headline-small {
+    @apply text-xl font-normal tracking-tight leading-snug;
+    /* 24px / 32px */
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+
+  /* Title */
+  .title-large {
+    @apply text-lg font-medium tracking-tight leading-snug;
+    /* 22px / 28px */
+    font-size: 1.375rem;
+    line-height: 1.75rem;
+  }
+
+  .title-medium {
+    @apply text-base font-medium tracking-tight leading-normal;
+    /* 16px / 24px */
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  .title-small {
+    @apply text-sm font-medium tracking-tight leading-normal;
+    /* 14px / 20px */
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+
+  /* Label */
+  .label-large {
+    @apply text-sm font-medium tracking-wide leading-normal;
+    /* 14px / 20px */
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    letter-spacing: 0.01em;
+  }
+
+  .label-medium {
+    @apply text-xs font-medium tracking-wide leading-normal;
+    /* 12px / 16px */
+    font-size: 0.75rem;
+    line-height: 1rem;
+    letter-spacing: 0.05em;
+  }
+
+  .label-small {
+    @apply text-xs font-medium tracking-wider leading-normal;
+    /* 11px / 16px */
+    font-size: 0.6875rem;
+    line-height: 1rem;
+    letter-spacing: 0.05em;
+  }
+
+  /* Body */
+  .body-large {
+    @apply text-base font-normal tracking-normal leading-relaxed;
+    /* 16px / 24px */
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  .body-medium {
+    @apply text-sm font-normal tracking-normal leading-relaxed;
+    /* 14px / 20px */
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+
+  .body-small {
+    @apply text-xs font-normal tracking-normal leading-relaxed;
+    /* 12px / 16px */
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+}
